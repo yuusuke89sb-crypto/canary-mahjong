@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>麻雀かふぇ キャナリィ｜公式ルール練習会 成績帳</title>
+  <title>いちのみや連盟公式ルール練習会｜成績帳</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,11 +104,11 @@
         </svg>
         <div class="min-w-0">
           <div class="font-en text-[10px] tracking-[0.22em] text-[#F2C230]">JPML OFFICIAL RULES · ICHINOMIYA</div>
-          <h1 class="leading-tight mt-0.5">
-            <span class="font-dela text-[22px] text-[#F4EBD9]">練習会</span>
-            <span class="text-[13px] font-extrabold text-[#F4EBD9] ml-1">成績帳</span>
+          <h1 class="leading-tight mt-0.5 flex flex-wrap items-baseline gap-x-1.5">
+            <span class="font-dela text-[16px] sm:text-[18px] text-[#F4EBD9]">いちのみや連盟公式ルール練習会</span>
+            <span class="text-[11px] font-extrabold text-[#F2C230]">成績帳</span>
           </h1>
-          <div class="text-[11px] font-bold text-[#C9B998]">麻雀かふぇ キャナリィ／連盟公式ルール</div>
+          <div class="text-[10.5px] font-bold text-[#C9B998]">会場：まーじゃんカフェ キャナリィ（一宮駅前）</div>
         </div>
       </div>
 
@@ -299,7 +299,7 @@
                   <span id="prof-badge"
                     class="text-xs font-bold px-2 py-0.5 rounded-full bg-[#14241E] text-[#F4EBD9]">-</span>
                 </div>
-                <p class="text-xs text-[#14241E] font-bold mt-0.5">麻雀かふぇ キャナリィ 公式ルール練習会</p>
+                <p class="text-xs text-[#14241E] font-bold mt-0.5">いちのみや連盟公式ルール練習会</p>
               </div>
             </div>
             <div class="text-right">
@@ -392,6 +392,8 @@
             <div class="font-en text-[10px] tracking-[0.18em] text-[#5B6B62]">ENTRY</div>
           </div>
           <dl class="text-xs grid grid-cols-12 gap-y-2">
+            <dt class="col-span-3 font-bold text-[#5B6B62]">会場</dt>
+            <dd class="col-span-9 font-bold">まーじゃんカフェ キャナリィ（一宮駅前）</dd>
             <dt class="col-span-3 font-bold text-[#5B6B62]">料金</dt>
             <dd class="col-span-9 font-extrabold">1半荘 500円<span class="font-bold text-[#4B5A52]">（プロ・女性は 400円）</span></dd>
             <dt class="col-span-3 font-bold text-[#5B6B62]">時間</dt>
@@ -617,7 +619,7 @@
 
     <!-- フッター -->
     <footer class="px-4 py-4 mt-6 bg-[#0F2E25] text-[#C9B998] text-[11px] font-bold flex items-center justify-between">
-      <span>麻雀かふぇ キャナリィ（一宮駅前）<br><span class="font-en tracking-[0.18em] text-[10px]">MONDAY NIGHT MAHJONG PRACTICE</span></span>
+      <span>いちのみや連盟公式ルール練習会<br><span class="text-[10px] text-[#C9B998]/80">会場：まーじゃんカフェ キャナリィ（一宮駅前）</span></span>
       <button onclick="switchTab('input')" id="tab-btn-input" class="font-en text-[10px] tracking-[0.2em] text-[#C9B998]/70 underline underline-offset-2">
         STAFF<span id="admin-tab-icon"></span>
       </button>
@@ -2108,13 +2110,13 @@
       }).join('');
 
       document.getElementById('share-text-content').textContent =
-        `【麻雀かふぇ キャナリィ 連盟公式ルール練習会】
+        `【いちのみや連盟公式ルール練習会】
 ${st.name}の成績カルテ
 ・通算：${sign}${st.totalPt.toFixed(1)}pt（${st.games}戦 / 平均${st.avgPt > 0 ? '+' : ''}${st.avgPt.toFixed(1)}pt）
 ・平均着順：${st.avgRank}（${st.ranks.join('-')}）
 ・平均素点：${st.avgScore.toLocaleString()}点（最高${st.maxScore.toLocaleString()}点）
 ・浮き率：${st.ukiRate}%
-#キャナリィ練習会 #日本プロ麻雀連盟 #一宮`;
+#いちのみや連盟公式ルール練習会 #日本プロ麻雀連盟 #一宮`;
 
       // 個人の直近対局履歴
       const myLogs = [];
